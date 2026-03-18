@@ -1,3 +1,70 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "sterile-gauze",
+      "description": "Sterile Gauze Pads 4x4",
+      "imageUrl": "https://picsum.photos/seed/gauze/600/400",
+      "imageHint": "gauze pads"
+    },
+    {
+      "id": "scalpel-handle",
+      "description": "Surgical Scalpel Handle #3",
+      "imageUrl": "https://picsum.photos/seed/scalpel/600/400",
+      "imageHint": "scalpel handle"
+    },
+    {
+      "id": "mayo-scissors",
+      "description": "Mayo Scissors",
+      "imageUrl": "https://picsum.photos/seed/scissors/600/400",
+      "imageHint": "mayo scissors"
+    },
+    {
+      "id": "iodine-solution",
+      "description": "Iodine Prep Solution",
+      "imageUrl": "https://picsum.photos/seed/iodine/600/400",
+      "imageHint": "iodine solution"
+    },
+    {
+      "id": "disposable-gloves",
+      "description": "Disposable Gloves",
+      "imageUrl": "https://picsum.photos/seed/gloves/600/400",
+      "imageHint": "disposable gloves"
+    },
+    {
+      "id": "sterile-drapes",
+      "description": "Sterile Drapes",
+      "imageUrl": "https://picsum.photos/seed/drapes/600/400",
+      "imageHint": "sterile drapes"
+    },
+    {
+      "id": "suture-kit",
+      "description": "Suture Kit",
+      "imageUrl": "https://picsum.photos/seed/suture/600/400",
+      "imageHint": "suture kit"
+    },
+    {
+      "id": "forceps",
+      "description": "Forceps",
+      "imageUrl": "https://picsum.photos/seed/forceps/600/400",
+      "imageHint": "forceps"
+    },
+    {
+      "id": "saline-solution",
+      "description": "Saline Solution",
+      "imageUrl": "https://picsum.photos/seed/saline/600/400",
+      "imageHint": "saline solution"
+    },
+    {
+      "id": "surgical-gown",
+      "description": "Surgical Gown",
+      "imageUrl": "https://picsum.photos/seed/gown/600/400",
+      "imageHint": "surgical gown"
+    },
+    {
+      "id": "face-mask",
+      "description": "Face Mask with Shield",
+      "imageUrl": "https://picsum.photos/seed/mask/600/400",
+      "imageHint": "face mask"
+    }
+  ]
 }
